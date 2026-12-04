@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-03T00:16:50+03:00"><shop><name>InRoom</name><company>InRoom</company><url>https://in-room.ru</url><platform>inSales</platform><currencies><currency id="RUB" rate="1.0" /></currencies><categories><category id="31425258" parentId="31283128">Эллипс</category><category id="57472993" parentId="31026311">Флюид</category><category id="31425260" parentId="31283128">Дельта</category><category id="31119835" parentId="31026311">Эллипс</category><category id="31425265" parentId="31283128">Абстракт</category><category id="31119836" parentId="31026311">Дельта</category><category id="32290817" parentId="31283128">Абстракт Элит</category><category id="31425270" parentId="31283128">Оптима</category><category id="31119837" parentId="31026311">Абстракт</category><category id="32290433" parentId="31026311">Абстракт Элит</category><category id="31425273" parentId="31283128">Оптима Лайт</category><category id="31425281" parentId="31283128">Лайн</category><category id="31119838" parentId="31026311">Оптима</category><category id="31119839" parentId="31026311">Оптима Лайт</category><category id="31425282" parentId="31283128">Скайлайн</category><category id="31425327" parentId="31283128">Прайм</category><category id="31119840" parentId="31026311">Лайн</category><category id="31119841" parentId="31026311">Скайлайн</category><category id="31425328" parentId="31283128">Квадро</category><category id="31119842" parentId="31026311">Прайм</category><category id="31026311">Кровати с подъемным механизмом</category><category id="31425349" parentId="31283128">Мидл</category><category id="31119843" parentId="31026311">Квадро</category><category id="42072193" parentId="31283128">Медиум</category><category id="31119844" parentId="31026311">Мидл</category><category id="31425358" parentId="31283128">Изи</category><category id="31283128">Кровати с настилом</category><category id="31425367" parentId="31283128">Бокс</category><category id="42071937" parentId="31026311">Медиум</category><category id="31119846" parentId="31026311">Изи</category><category id="31119847" parentId="31026311">Бокс</category></categories><offers>
+<yml_catalog date="2026-12-04T03:50:36+03:00"><shop><name>InRoom</name><company>InRoom</company><url>https://in-room.ru</url><platform>inSales</platform><currencies><currency id="RUB" rate="1.0" /></currencies><categories><category id="31425258" parentId="31283128">Эллипс</category><category id="57472993" parentId="31026311">Флюид</category><category id="31425260" parentId="31283128">Дельта</category><category id="31119835" parentId="31026311">Эллипс</category><category id="31425265" parentId="31283128">Абстракт</category><category id="31119836" parentId="31026311">Дельта</category><category id="32290817" parentId="31283128">Абстракт Элит</category><category id="31425270" parentId="31283128">Оптима</category><category id="31119837" parentId="31026311">Абстракт</category><category id="32290433" parentId="31026311">Абстракт Элит</category><category id="31425273" parentId="31283128">Оптима Лайт</category><category id="31425281" parentId="31283128">Лайн</category><category id="31119838" parentId="31026311">Оптима</category><category id="31119839" parentId="31026311">Оптима Лайт</category><category id="31425282" parentId="31283128">Скайлайн</category><category id="31425327" parentId="31283128">Прайм</category><category id="31119840" parentId="31026311">Лайн</category><category id="31119841" parentId="31026311">Скайлайн</category><category id="31425328" parentId="31283128">Квадро</category><category id="31119842" parentId="31026311">Прайм</category><category id="31026311">Кровати с подъемным механизмом</category><category id="31425349" parentId="31283128">Мидл</category><category id="31119843" parentId="31026311">Квадро</category><category id="42072193" parentId="31283128">Медиум</category><category id="31119844" parentId="31026311">Мидл</category><category id="31425358" parentId="31283128">Изи</category><category id="31283128">Кровати с настилом</category><category id="31425367" parentId="31283128">Бокс</category><category id="42071937" parentId="31026311">Медиум</category><category id="31119846" parentId="31026311">Изи</category><category id="31119847" parentId="31026311">Бокс</category></categories><offers>
       <offer available="true" id="999489153" group_id="1115798913">
         <url>https://in-room.rqch.ru/</url>
         <price>34708.0</price>
@@ -2871,6 +2871,287 @@
         <count>100</count>
         
       <offer_id>1244445825</offer_id><model>Мидл</model><color>терракотовый</color><width>120</width><length>185</length><lift>Нет</lift><color_group>pink</color_group><available_value>true</available_value></offer>
+
+      <offer available="true" id="996410625" group_id="1114618369">
+        <url>https://in-room.rqch.ru/</url>
+        <price>32158.0</price>
+        <oldprice>57960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31119838</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/7937/1314430721/6373586575.jpg</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
+        <count>100</count>
+        
+      <offer_id>996410625</offer_id><model>Оптима</model><color>синий</color><width>160</width><length>190</length><lift>Да</lift><color_group>blue</color_group><available_value>true</available_value></offer>
+      <offer available="true" id="996410881" group_id="1114618369">
+        <url>https://in-room.rqch.ru/</url>
+        <price>32158.0</price>
+        <oldprice>57960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31119838</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/6913/1314429697/6373586567.jpg</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
+        <count>100</count>
+        
+      <offer_id>996410881</offer_id><model>Оптима</model><color>светло-серый</color><width>160</width><length>190</length><lift>Да</lift><color_group>light</color_group><available_value>true</available_value></offer>
+      <offer available="true" id="996411393" group_id="1114618369">
+        <url>https://in-room.rqch.ru/</url>
+        <price>32158.0</price>
+        <oldprice>57960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31119838</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/7041/1314429825/6373586574.jpg</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
+        <count>100</count>
+        
+      <offer_id>996411393</offer_id><model>Оптима</model><color>слоновая кость</color><width>160</width><length>190</length><lift>Да</lift><color_group>light</color_group><available_value>true</available_value></offer>
+      <offer available="true" id="996410369" group_id="1114618369">
+        <url>https://in-room.rqch.ru/</url>
+        <price>32158.0</price>
+        <oldprice>57960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31119838</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/7681/1314430465/6373586554.jpg</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
+        <count>100</count>
+        
+      <offer_id>996410369</offer_id><model>Оптима</model><color>пыльная роза</color><width>160</width><length>190</length><lift>Да</lift><color_group>pink</color_group><available_value>true</available_value></offer>
+      <offer available="true" id="996411649" group_id="1114618369">
+        <url>https://in-room.rqch.ru/</url>
+        <price>32158.0</price>
+        <oldprice>57960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31119838</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/7809/1314430593/6373586555.jpg</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
+        <count>100</count>
+        
+      <offer_id>996411649</offer_id><model>Оптима</model><color>мятный</color><width>160</width><length>190</length><lift>Да</lift><color_group>blue</color_group><available_value>true</available_value></offer>
+      <offer available="true" id="998350977" group_id="1114618369">
+        <url>https://in-room.rqch.ru/</url>
+        <price>32158.0</price>
+        <oldprice>57960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31119838</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/1/1316749313/Coffee.jpg</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
+        <count>100</count>
+        
+      <offer_id>998350977</offer_id><model>Оптима</model><color>темно-коричневый</color><width>160</width><length>190</length><lift>Да</lift><color_group>beige</color_group><available_value>true</available_value></offer>
+      <offer available="true" id="996411905" group_id="1114618369">
+        <url>https://in-room.rqch.ru/</url>
+        <price>32158.0</price>
+        <oldprice>57960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31119838</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/1/1314430977/6373586562.jpg</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
+        <count>100</count>
+        
+      <offer_id>996411905</offer_id><model>Оптима</model><color>бежевый</color><width>160</width><length>190</length><lift>Да</lift><color_group>beige</color_group><available_value>true</available_value></offer>
+      <offer available="true" id="996412161" group_id="1114618369">
+        <url>https://in-room.rqch.ru/</url>
+        <price>32158.0</price>
+        <oldprice>57960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31119838</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/7169/1314429953/6373586576.jpg</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
+        <count>100</count>
+        
+      <offer_id>996412161</offer_id><model>Оптима</model><color>черный</color><width>160</width><length>190</length><lift>Да</lift><color_group>dark</color_group><available_value>true</available_value></offer>
+      <offer available="true" id="996412417" group_id="1114618369">
+        <url>https://in-room.rqch.ru/</url>
+        <price>32158.0</price>
+        <oldprice>57960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31119838</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/7425/1314430209/6373586561.jpg</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
+        <count>100</count>
+        
+      <offer_id>996412417</offer_id><model>Оптима</model><color>бирюзовый</color><width>160</width><length>190</length><lift>Да</lift><color_group>blue</color_group><available_value>true</available_value></offer>
+      <offer available="true" id="996412673" group_id="1114618369">
+        <url>https://in-room.rqch.ru/</url>
+        <price>32158.0</price>
+        <oldprice>57960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31119838</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/7297/1314430081/6373586570.jpg</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
+        <count>100</count>
+        
+      <offer_id>996412673</offer_id><model>Оптима</model><color>светло-коричневый</color><width>160</width><length>190</length><lift>Да</lift><color_group>beige</color_group><available_value>true</available_value></offer>
+      <offer available="true" id="996411137" group_id="1114618369">
+        <url>https://in-room.rqch.ru/</url>
+        <price>32158.0</price>
+        <oldprice>57960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31119838</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/7553/1314430337/6373586564.jpg</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
+        <count>100</count>
+        
+      <offer_id>996411137</offer_id><model>Оптима</model><color>темно-серый</color><width>160</width><length>190</length><lift>Да</lift><color_group>grey</color_group><available_value>true</available_value></offer>
+      <offer available="true" id="998350721" group_id="1114618369">
+        <url>https://in-room.rqch.ru/</url>
+        <price>32158.0</price>
+        <oldprice>57960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31119838</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/8065/1316749185/Milk.jpg</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
+        <count>100</count>
+        
+      <offer_id>998350721</offer_id><model>Оптима</model><color>молочный</color><width>160</width><length>190</length><lift>Да</lift><color_group>light</color_group><available_value>true</available_value></offer>
+      <offer available="true" id="999849857" group_id="1114618369">
+        <url>https://in-room.rqch.ru/</url>
+        <price>32158.0</price>
+        <oldprice>57960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31119838</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/2529/3288984033/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%82%D0%B5%D1%80%D1%80%D0%B0%D0%BA%D0%BE%D1%82%D0%BE%D0%B2%D1%8B%D0%B9.jpg</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
+        <count>100</count>
+        
+      <offer_id>999849857</offer_id><model>Оптима</model><color>терракотовый</color><width>160</width><length>190</length><lift>Да</lift><color_group>pink</color_group><available_value>true</available_value></offer>
+      <offer available="true" id="2330566481" group_id="1114618369">
+        <url>https://in-room.rqch.ru/</url>
+        <price>32158.0</price>
+        <oldprice>57960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31119838</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/193/3288989889/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D0%B2%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9.jpg</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
+        <count>100</count>
+        
+      <offer_id>2330566481</offer_id><model>Оптима</model><color>винный</color><width>160</width><length>190</length><lift>Да</lift><color_group>pink</color_group><available_value>true</available_value></offer>
 
       <offer available="true" id="1508272769" group_id="1087956097">
         <url>https://in-room.rqch.ru/</url>
@@ -28869,287 +29150,6 @@
         <count>100</count>
         
       <offer_id>2330566377</offer_id><model>Оптима</model><color>винный</color><width>160</width><length>200</length><lift>Да</lift><color_group>pink</color_group><available_value>true</available_value></offer>
-
-      <offer available="true" id="996410625" group_id="1114618369">
-        <url>https://in-room.rqch.ru/</url>
-        <price>32158.0</price>
-        <oldprice>57960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31119838</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/7937/1314430721/6373586575.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
-        <count>100</count>
-        
-      <offer_id>996410625</offer_id><model>Оптима</model><color>синий</color><width>160</width><length>190</length><lift>Да</lift><color_group>blue</color_group><available_value>true</available_value></offer>
-      <offer available="true" id="996410881" group_id="1114618369">
-        <url>https://in-room.rqch.ru/</url>
-        <price>32158.0</price>
-        <oldprice>57960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31119838</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/6913/1314429697/6373586567.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
-        <count>100</count>
-        
-      <offer_id>996410881</offer_id><model>Оптима</model><color>светло-серый</color><width>160</width><length>190</length><lift>Да</lift><color_group>light</color_group><available_value>true</available_value></offer>
-      <offer available="true" id="996411393" group_id="1114618369">
-        <url>https://in-room.rqch.ru/</url>
-        <price>32158.0</price>
-        <oldprice>57960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31119838</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/7041/1314429825/6373586574.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
-        <count>100</count>
-        
-      <offer_id>996411393</offer_id><model>Оптима</model><color>слоновая кость</color><width>160</width><length>190</length><lift>Да</lift><color_group>light</color_group><available_value>true</available_value></offer>
-      <offer available="true" id="996410369" group_id="1114618369">
-        <url>https://in-room.rqch.ru/</url>
-        <price>32158.0</price>
-        <oldprice>57960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31119838</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/7681/1314430465/6373586554.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
-        <count>100</count>
-        
-      <offer_id>996410369</offer_id><model>Оптима</model><color>пыльная роза</color><width>160</width><length>190</length><lift>Да</lift><color_group>pink</color_group><available_value>true</available_value></offer>
-      <offer available="true" id="996411649" group_id="1114618369">
-        <url>https://in-room.rqch.ru/</url>
-        <price>32158.0</price>
-        <oldprice>57960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31119838</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/7809/1314430593/6373586555.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
-        <count>100</count>
-        
-      <offer_id>996411649</offer_id><model>Оптима</model><color>мятный</color><width>160</width><length>190</length><lift>Да</lift><color_group>blue</color_group><available_value>true</available_value></offer>
-      <offer available="true" id="998350977" group_id="1114618369">
-        <url>https://in-room.rqch.ru/</url>
-        <price>32158.0</price>
-        <oldprice>57960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31119838</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/1/1316749313/Coffee.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
-        <count>100</count>
-        
-      <offer_id>998350977</offer_id><model>Оптима</model><color>темно-коричневый</color><width>160</width><length>190</length><lift>Да</lift><color_group>beige</color_group><available_value>true</available_value></offer>
-      <offer available="true" id="996411905" group_id="1114618369">
-        <url>https://in-room.rqch.ru/</url>
-        <price>32158.0</price>
-        <oldprice>57960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31119838</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/1/1314430977/6373586562.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
-        <count>100</count>
-        
-      <offer_id>996411905</offer_id><model>Оптима</model><color>бежевый</color><width>160</width><length>190</length><lift>Да</lift><color_group>beige</color_group><available_value>true</available_value></offer>
-      <offer available="true" id="996412161" group_id="1114618369">
-        <url>https://in-room.rqch.ru/</url>
-        <price>32158.0</price>
-        <oldprice>57960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31119838</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/7169/1314429953/6373586576.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
-        <count>100</count>
-        
-      <offer_id>996412161</offer_id><model>Оптима</model><color>черный</color><width>160</width><length>190</length><lift>Да</lift><color_group>dark</color_group><available_value>true</available_value></offer>
-      <offer available="true" id="996412417" group_id="1114618369">
-        <url>https://in-room.rqch.ru/</url>
-        <price>32158.0</price>
-        <oldprice>57960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31119838</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/7425/1314430209/6373586561.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
-        <count>100</count>
-        
-      <offer_id>996412417</offer_id><model>Оптима</model><color>бирюзовый</color><width>160</width><length>190</length><lift>Да</lift><color_group>blue</color_group><available_value>true</available_value></offer>
-      <offer available="true" id="996412673" group_id="1114618369">
-        <url>https://in-room.rqch.ru/</url>
-        <price>32158.0</price>
-        <oldprice>57960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31119838</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/7297/1314430081/6373586570.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
-        <count>100</count>
-        
-      <offer_id>996412673</offer_id><model>Оптима</model><color>светло-коричневый</color><width>160</width><length>190</length><lift>Да</lift><color_group>beige</color_group><available_value>true</available_value></offer>
-      <offer available="true" id="996411137" group_id="1114618369">
-        <url>https://in-room.rqch.ru/</url>
-        <price>32158.0</price>
-        <oldprice>57960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31119838</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/7553/1314430337/6373586564.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
-        <count>100</count>
-        
-      <offer_id>996411137</offer_id><model>Оптима</model><color>темно-серый</color><width>160</width><length>190</length><lift>Да</lift><color_group>grey</color_group><available_value>true</available_value></offer>
-      <offer available="true" id="998350721" group_id="1114618369">
-        <url>https://in-room.rqch.ru/</url>
-        <price>32158.0</price>
-        <oldprice>57960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31119838</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/8065/1316749185/Milk.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
-        <count>100</count>
-        
-      <offer_id>998350721</offer_id><model>Оптима</model><color>молочный</color><width>160</width><length>190</length><lift>Да</lift><color_group>light</color_group><available_value>true</available_value></offer>
-      <offer available="true" id="999849857" group_id="1114618369">
-        <url>https://in-room.rqch.ru/</url>
-        <price>32158.0</price>
-        <oldprice>57960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31119838</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/2529/3288984033/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%82%D0%B5%D1%80%D1%80%D0%B0%D0%BA%D0%BE%D1%82%D0%BE%D0%B2%D1%8B%D0%B9.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
-        <count>100</count>
-        
-      <offer_id>999849857</offer_id><model>Оптима</model><color>терракотовый</color><width>160</width><length>190</length><lift>Да</lift><color_group>pink</color_group><available_value>true</available_value></offer>
-      <offer available="true" id="2330566481" group_id="1114618369">
-        <url>https://in-room.rqch.ru/</url>
-        <price>32158.0</price>
-        <oldprice>57960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31119838</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/193/3288989889/%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D0%B2%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с подъемным механизмом Оптима, 160х190</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Мягкая кровать «Оптима» 160×190 с подъёмным механизмом и ящиком для хранения. Велюровая обивка, ортопедическое основание, массив сосны. Выбор цвета и комплектации. Доставка по России.</description>
-        <count>100</count>
-        
-      <offer_id>2330566481</offer_id><model>Оптима</model><color>винный</color><width>160</width><length>190</length><lift>Да</lift><color_group>pink</color_group><available_value>true</available_value></offer>
 
       <offer available="true" id="996423169" group_id="1114621569">
         <url>https://in-room.rqch.ru/</url>
