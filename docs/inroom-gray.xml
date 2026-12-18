@@ -1,5 +1,45 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-17T08:33:05+03:00"><shop><name>InRoom</name><company>InRoom</company><url>https://in-room.ru</url><platform>inSales</platform><currencies><currency id="RUB" rate="1.0" /></currencies><categories><category id="31425258" parentId="31283128">Эллипс</category><category id="57472993" parentId="31026311">Флюид</category><category id="31425260" parentId="31283128">Дельта</category><category id="31119835" parentId="31026311">Эллипс</category><category id="31425265" parentId="31283128">Абстракт</category><category id="31119836" parentId="31026311">Дельта</category><category id="32290817" parentId="31283128">Абстракт Элит</category><category id="31425270" parentId="31283128">Оптима</category><category id="31119837" parentId="31026311">Абстракт</category><category id="32290433" parentId="31026311">Абстракт Элит</category><category id="31425273" parentId="31283128">Оптима Лайт</category><category id="31425281" parentId="31283128">Лайн</category><category id="31119838" parentId="31026311">Оптима</category><category id="31119839" parentId="31026311">Оптима Лайт</category><category id="31425282" parentId="31283128">Скайлайн</category><category id="31425327" parentId="31283128">Прайм</category><category id="31119840" parentId="31026311">Лайн</category><category id="31119841" parentId="31026311">Скайлайн</category><category id="31425328" parentId="31283128">Квадро</category><category id="31119842" parentId="31026311">Прайм</category><category id="31026311">Кровати с подъемным механизмом</category><category id="31425349" parentId="31283128">Мидл</category><category id="31119843" parentId="31026311">Квадро</category><category id="42072193" parentId="31283128">Медиум</category><category id="31119844" parentId="31026311">Мидл</category><category id="31425358" parentId="31283128">Изи</category><category id="31283128">Кровати с настилом</category><category id="31425367" parentId="31283128">Бокс</category><category id="42071937" parentId="31026311">Медиум</category><category id="31119846" parentId="31026311">Изи</category><category id="31119847" parentId="31026311">Бокс</category></categories><offers>
+<yml_catalog date="2026-12-18T07:37:59+03:00"><shop><name>InRoom</name><company>InRoom</company><url>https://in-room.ru</url><platform>inSales</platform><currencies><currency id="RUB" rate="1.0" /></currencies><categories><category id="31425258" parentId="31283128">Эллипс</category><category id="57472993" parentId="31026311">Флюид NEW</category><category id="31425260" parentId="31283128">Дельта</category><category id="31119835" parentId="31026311">Эллипс</category><category id="31425265" parentId="31283128">Абстракт</category><category id="31119836" parentId="31026311">Дельта</category><category id="32290817" parentId="31283128">Абстракт Элит</category><category id="31425270" parentId="31283128">Оптима</category><category id="31119837" parentId="31026311">Абстракт</category><category id="32290433" parentId="31026311">Абстракт Элит</category><category id="31425273" parentId="31283128">Оптима Лайт</category><category id="31425281" parentId="31283128">Лайн</category><category id="31119838" parentId="31026311">Оптима</category><category id="31119839" parentId="31026311">Оптима Лайт</category><category id="31425282" parentId="31283128">Скайлайн</category><category id="31425327" parentId="31283128">Прайм</category><category id="31119840" parentId="31026311">Лайн</category><category id="31119841" parentId="31026311">Скайлайн</category><category id="31425328" parentId="31283128">Квадро</category><category id="31119842" parentId="31026311">Прайм</category><category id="31026311">Кровати с подъемным механизмом</category><category id="31425349" parentId="31283128">Мидл</category><category id="31119843" parentId="31026311">Квадро</category><category id="42072193" parentId="31283128">Медиум</category><category id="31119844" parentId="31026311">Мидл</category><category id="31425358" parentId="31283128">Изи</category><category id="31283128">Кровати с настилом</category><category id="31425367" parentId="31283128">Бокс</category><category id="42071937" parentId="31026311">Медиум</category><category id="31119846" parentId="31026311">Изи</category><category id="31119847" parentId="31026311">Бокс</category></categories><offers>
+      <offer available="true" id="1051182593" group_id="1150278401">
+        <url>https://in-room.rqch.ru/</url>
+        <price>32158.0</price>
+        <oldprice>62960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425260</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/2737/3485420209/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%94%D0%B5%D0%BB%D1%8C%D1%82%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D1%81%D0%B5%D1%80%D1%8B%D0%B9.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Дельта, 140х200</name>
+
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+
+        <description>Кровать «Дельта» 140×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <count>100</count>
+
+      <offer_id>1051182593</offer_id><model>Дельта</model><color>темно-серый</color><width>140</width><length>200</length><lift>Нет</lift><color_group>grey</color_group><available_value>true</available_value></offer>
+      <offer available="true" id="2339020985" group_id="1922551169">
+        <url>https://in-room.rqch.ru/</url>
+        <price>34708.0</price>
+        <oldprice>69960.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>57472993</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/105/3310796905/%D1%82%D0%B5%D0%BC%D0%BD%D0%BE_%D1%81%D0%B5%D1%80%D1%8B%D0%B8%CC%86.jpg</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>NEW Двуспальная кровать с подъемным механизмом Флюид, 160х200</name>
+
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+
+        <description>Дизайнерская кровать InRoom Флюид 160×200 с волнообразным изголовьем и подъёмным механизмом. Ящик 150 л, массив сосны, велюр, нагрузка до 120 кг. Гарантия 12 мес.</description>
+        <count>100</count>
+
+      <offer_id>2339020985</offer_id><model>Флюид NEW</model><color>темно-серый</color><width>160</width><length>200</length><lift>Да</lift><color_group>grey</color_group><available_value>true</available_value></offer>
       <offer available="true" id="820457901" group_id="488280727">
         <url>https://in-room.rqch.ru/</url>
         <price>27908.0</price>
@@ -61,26 +101,6 @@
         <count>100</count>
 
       <offer_id>1049351041</offer_id><model>Изи</model><color>темно-серый</color><width>120</width><length>200</length><lift>Нет</lift><color_group>grey</color_group><available_value>true</available_value></offer>
-      <offer available="true" id="1051182593" group_id="1150278401">
-        <url>https://in-room.rqch.ru/</url>
-        <price>32158.0</price>
-        <oldprice>62960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31425260</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/7681/1450507777/7250735922.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с настилом Дельта, 140х200</name>
-
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-
-        <description>Кровать «Дельта» 140×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
-        <count>100</count>
-
-      <offer_id>1051182593</offer_id><model>Дельта</model><color>темно-серый</color><width>140</width><length>200</length><lift>Нет</lift><color_group>grey</color_group><available_value>true</available_value></offer>
       <offer available="true" id="1069890945" group_id="1162303105">
         <url>https://in-room.rqch.ru/</url>
         <price>27908.0</price>
@@ -283,24 +303,4 @@
         <count>100</count>
 
       <offer_id>1562738433</offer_id><model>Эллипс</model><color>синий+тёмно-серый</color><width>140</width><length>200</length><lift>Да</lift><color_group>grey</color_group><available_value>true</available_value></offer>
-      <offer available="true" id="2339020985" group_id="1922551169">
-        <url>https://in-room.rqch.ru/</url>
-        <price>34708.0</price>
-        <oldprice>69960.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>57472993</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/105/3310796905/%D1%82%D0%B5%D0%BC%D0%BD%D0%BE_%D1%81%D0%B5%D1%80%D1%8B%D0%B8%CC%86.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с подъемным механизмом Флюид, 160х200</name>
-
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-
-        <description>Дизайнерская кровать InRoom Флюид 160×200 с волнообразным изголовьем и подъёмным механизмом. Ящик 150 л, массив сосны, велюр, нагрузка до 120 кг. Гарантия 12 мес.</description>
-        <count>100</count>
-
-      <offer_id>2339020985</offer_id><model>Флюид</model><color>темно-серый</color><width>160</width><length>200</length><lift>Да</lift><color_group>grey</color_group><available_value>true</available_value></offer>
       </offers><collections /></shop></yml_catalog>
