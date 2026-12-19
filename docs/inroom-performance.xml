@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-18T07:37:59+03:00"><shop><name>InRoom</name><company>InRoom</company><url>https://in-room.ru</url><platform>inSales</platform><currencies><currency id="RUB" rate="1.0" /></currencies><categories><category id="31425258" parentId="31283128">Эллипс</category><category id="57472993" parentId="31026311">Флюид NEW</category><category id="31425260" parentId="31283128">Дельта</category><category id="31119835" parentId="31026311">Эллипс</category><category id="31425265" parentId="31283128">Абстракт</category><category id="31119836" parentId="31026311">Дельта</category><category id="32290817" parentId="31283128">Абстракт Элит</category><category id="31425270" parentId="31283128">Оптима</category><category id="31119837" parentId="31026311">Абстракт</category><category id="32290433" parentId="31026311">Абстракт Элит</category><category id="31425273" parentId="31283128">Оптима Лайт</category><category id="31425281" parentId="31283128">Лайн</category><category id="31119838" parentId="31026311">Оптима</category><category id="31119839" parentId="31026311">Оптима Лайт</category><category id="31425282" parentId="31283128">Скайлайн</category><category id="31425327" parentId="31283128">Прайм</category><category id="31119840" parentId="31026311">Лайн</category><category id="31119841" parentId="31026311">Скайлайн</category><category id="31425328" parentId="31283128">Квадро</category><category id="31119842" parentId="31026311">Прайм</category><category id="31026311">Кровати с подъемным механизмом</category><category id="31425349" parentId="31283128">Мидл</category><category id="31119843" parentId="31026311">Квадро</category><category id="42072193" parentId="31283128">Медиум</category><category id="31119844" parentId="31026311">Мидл</category><category id="31425358" parentId="31283128">Изи</category><category id="31283128">Кровати с настилом</category><category id="31425367" parentId="31283128">Бокс</category><category id="42071937" parentId="31026311">Медиум</category><category id="31119846" parentId="31026311">Изи</category><category id="31119847" parentId="31026311">Бокс</category></categories><offers>
+<yml_catalog date="2026-12-19T07:29:40+03:00"><shop><name>InRoom</name><company>InRoom</company><url>https://in-room.ru</url><platform>inSales</platform><currencies><currency id="RUB" rate="1.0" /></currencies><categories><category id="31425258" parentId="31283128">Эллипс</category><category id="57472993" parentId="31026311">Флюид NEW</category><category id="31425260" parentId="31283128">Дельта</category><category id="31119835" parentId="31026311">Эллипс</category><category id="31425265" parentId="31283128">Абстракт</category><category id="31119836" parentId="31026311">Дельта</category><category id="32290817" parentId="31283128">Абстракт Элит</category><category id="31425270" parentId="31283128">Оптима</category><category id="31119837" parentId="31026311">Абстракт</category><category id="32290433" parentId="31026311">Абстракт Элит</category><category id="31425273" parentId="31283128">Оптима Лайт</category><category id="31425281" parentId="31283128">Лайн</category><category id="31119838" parentId="31026311">Оптима</category><category id="31119839" parentId="31026311">Оптима Лайт</category><category id="31425282" parentId="31283128">Скайлайн</category><category id="31425327" parentId="31283128">Прайм</category><category id="31119840" parentId="31026311">Лайн</category><category id="31119841" parentId="31026311">Скайлайн</category><category id="31425328" parentId="31283128">Квадро</category><category id="31119842" parentId="31026311">Прайм</category><category id="31026311">Кровати с подъемным механизмом</category><category id="31425349" parentId="31283128">Мидл</category><category id="31119843" parentId="31026311">Квадро</category><category id="42072193" parentId="31283128">Медиум</category><category id="31119844" parentId="31026311">Мидл</category><category id="31425358" parentId="31283128">Изи</category><category id="31283128">Кровати с настилом</category><category id="31425367" parentId="31283128">Бокс</category><category id="42071937" parentId="31026311">Медиум</category><category id="31119846" parentId="31026311">Изи</category><category id="31119847" parentId="31026311">Бокс</category></categories><offers>
       <offer available="true" id="816385440" group_id="488280798">
         <url>https://in-room.ru/product/dvuspalnaya-krovat-s-podemnym-mehanizmom-inrum-line-180h200?variant_id=816385440</url>
         <price>36408.0</price>
@@ -426,6 +426,487 @@
         <param name="Длина спального места, см">200</param>
         <param name="Ширина спального места, см">180</param>
         <param name="Цвет">терракотовый</param>
+        <count>100</count>
+        
+      </offer>
+
+      <offer available="true" id="1069911937" group_id="1162310145">
+        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069911937</url>
+        <price>29608.0</price>
+        <oldprice>38976.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425270</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/7177/3486718985/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D1%81%D0%B8%D0%BD%D0%B8%D0%B9.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <param name="Матрас в комплекте">Нет</param>
+        <param name="Гарантийный срок">12 месяцев</param>
+        <param name="Высота изголовья, см">100</param>
+        <param name="Материал корпуса">Массив сосны;ДСП</param>
+        <param name="Макс. нагрузка, кг">240</param>
+        <param name="Вид основания">Настил</param>
+        <param name="Подъемный механизм">Нет</param>
+        <param name="Ящики для белья">Нет</param>
+        <param name="Размер спального места, см">160х200</param>
+        <param name="Длина спального места, см">200</param>
+        <param name="Ширина спального места, см">160</param>
+        <param name="Цвет">синий</param>
+        <count>100</count>
+        
+      </offer>
+      <offer available="true" id="1069912321" group_id="1162310145">
+        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069912321</url>
+        <price>29608.0</price>
+        <oldprice>38976.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425270</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/6201/3486718009/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D1%81%D0%B2%D0%B5%D1%82%D0%BB%D0%BE_%D1%81%D0%B5%D1%80%D1%8B%D0%B9.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <param name="Матрас в комплекте">Нет</param>
+        <param name="Гарантийный срок">12 месяцев</param>
+        <param name="Высота изголовья, см">100</param>
+        <param name="Материал корпуса">Массив сосны;ДСП</param>
+        <param name="Макс. нагрузка, кг">240</param>
+        <param name="Вид основания">Настил</param>
+        <param name="Подъемный механизм">Нет</param>
+        <param name="Ящики для белья">Нет</param>
+        <param name="Размер спального места, см">160х200</param>
+        <param name="Длина спального места, см">200</param>
+        <param name="Ширина спального места, см">160</param>
+        <param name="Цвет">светло-серый</param>
+        <count>100</count>
+        
+      </offer>
+      <offer available="true" id="1069912577" group_id="1162310145">
+        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069912577</url>
+        <price>29608.0</price>
+        <oldprice>38976.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425270</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/7361/3486719169/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D1%81%D0%BB%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BA%D0%BE%D1%81%D1%82%D1%8C.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <param name="Матрас в комплекте">Нет</param>
+        <param name="Гарантийный срок">12 месяцев</param>
+        <param name="Высота изголовья, см">100</param>
+        <param name="Материал корпуса">Массив сосны;ДСП</param>
+        <param name="Макс. нагрузка, кг">240</param>
+        <param name="Вид основания">Настил</param>
+        <param name="Подъемный механизм">Нет</param>
+        <param name="Ящики для белья">Нет</param>
+        <param name="Размер спального места, см">160х200</param>
+        <param name="Длина спального места, см">200</param>
+        <param name="Ширина спального места, см">160</param>
+        <param name="Цвет">слоновая кость</param>
+        <count>100</count>
+        
+      </offer>
+      <offer available="true" id="1069912833" group_id="1162310145">
+        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069912833</url>
+        <price>29608.0</price>
+        <oldprice>38976.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425270</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/5921/3486717729/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D0%BF%D1%8B%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%80%D0%BE%D0%B7%D0%B0.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <param name="Матрас в комплекте">Нет</param>
+        <param name="Гарантийный срок">12 месяцев</param>
+        <param name="Высота изголовья, см">100</param>
+        <param name="Материал корпуса">Массив сосны;ДСП</param>
+        <param name="Макс. нагрузка, кг">240</param>
+        <param name="Вид основания">Настил</param>
+        <param name="Подъемный механизм">Нет</param>
+        <param name="Ящики для белья">Нет</param>
+        <param name="Размер спального места, см">160х200</param>
+        <param name="Длина спального места, см">200</param>
+        <param name="Ширина спального места, см">160</param>
+        <param name="Цвет">пыльная роза</param>
+        <count>100</count>
+        
+      </offer>
+      <offer available="true" id="1069913089" group_id="1162310145">
+        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069913089</url>
+        <price>29608.0</price>
+        <oldprice>38976.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425270</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/5425/3486717233/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D0%BC%D1%8F%D1%82%D0%BD%D1%8B%D0%B9.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <param name="Матрас в комплекте">Нет</param>
+        <param name="Гарантийный срок">12 месяцев</param>
+        <param name="Высота изголовья, см">100</param>
+        <param name="Материал корпуса">Массив сосны;ДСП</param>
+        <param name="Макс. нагрузка, кг">240</param>
+        <param name="Вид основания">Настил</param>
+        <param name="Подъемный механизм">Нет</param>
+        <param name="Ящики для белья">Нет</param>
+        <param name="Размер спального места, см">160х200</param>
+        <param name="Длина спального места, см">200</param>
+        <param name="Ширина спального места, см">160</param>
+        <param name="Цвет">мятный</param>
+        <count>100</count>
+        
+      </offer>
+      <offer available="true" id="1069913345" group_id="1162310145">
+        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069913345</url>
+        <price>29608.0</price>
+        <oldprice>38976.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425270</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/4937/3486716745/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D0%BA%D0%BE%D1%80%D0%B8%D1%87%D0%BD%D0%B5%D0%B2%D1%8B%D0%B9.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <param name="Матрас в комплекте">Нет</param>
+        <param name="Гарантийный срок">12 месяцев</param>
+        <param name="Высота изголовья, см">100</param>
+        <param name="Материал корпуса">Массив сосны;ДСП</param>
+        <param name="Макс. нагрузка, кг">240</param>
+        <param name="Вид основания">Настил</param>
+        <param name="Подъемный механизм">Нет</param>
+        <param name="Ящики для белья">Нет</param>
+        <param name="Размер спального места, см">160х200</param>
+        <param name="Длина спального места, см">200</param>
+        <param name="Ширина спального места, см">160</param>
+        <param name="Цвет">темно-коричневый</param>
+        <count>100</count>
+        
+      </offer>
+      <offer available="true" id="1069913729" group_id="1162310145">
+        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069913729</url>
+        <price>29608.0</price>
+        <oldprice>38976.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425270</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/4393/3486716201/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D0%B1%D0%B5%D0%B6%D0%B5%D0%B2%D1%8B%D0%B9.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <param name="Матрас в комплекте">Нет</param>
+        <param name="Гарантийный срок">12 месяцев</param>
+        <param name="Высота изголовья, см">100</param>
+        <param name="Материал корпуса">Массив сосны;ДСП</param>
+        <param name="Макс. нагрузка, кг">240</param>
+        <param name="Вид основания">Настил</param>
+        <param name="Подъемный механизм">Нет</param>
+        <param name="Ящики для белья">Нет</param>
+        <param name="Размер спального места, см">160х200</param>
+        <param name="Длина спального места, см">200</param>
+        <param name="Ширина спального места, см">160</param>
+        <param name="Цвет">бежевый</param>
+        <count>100</count>
+        
+      </offer>
+      <offer available="true" id="1069913985" group_id="1162310145">
+        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069913985</url>
+        <price>29608.0</price>
+        <oldprice>38976.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425270</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/7697/3486719505/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D1%87%D0%B5%D1%80%D0%BD%D1%8B%D0%B9.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <param name="Матрас в комплекте">Нет</param>
+        <param name="Гарантийный срок">12 месяцев</param>
+        <param name="Высота изголовья, см">100</param>
+        <param name="Материал корпуса">Массив сосны;ДСП</param>
+        <param name="Макс. нагрузка, кг">240</param>
+        <param name="Вид основания">Настил</param>
+        <param name="Подъемный механизм">Нет</param>
+        <param name="Ящики для белья">Нет</param>
+        <param name="Размер спального места, см">160х200</param>
+        <param name="Длина спального места, см">200</param>
+        <param name="Ширина спального места, см">160</param>
+        <param name="Цвет">черный</param>
+        <count>100</count>
+        
+      </offer>
+      <offer available="true" id="1069914113" group_id="1162310145">
+        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069914113</url>
+        <price>29608.0</price>
+        <oldprice>38976.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425270</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/4537/3486716345/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D0%B1%D0%B8%D1%80%D1%8E%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <param name="Матрас в комплекте">Нет</param>
+        <param name="Гарантийный срок">12 месяцев</param>
+        <param name="Высота изголовья, см">100</param>
+        <param name="Материал корпуса">Массив сосны;ДСП</param>
+        <param name="Макс. нагрузка, кг">240</param>
+        <param name="Вид основания">Настил</param>
+        <param name="Подъемный механизм">Нет</param>
+        <param name="Ящики для белья">Нет</param>
+        <param name="Размер спального места, см">160х200</param>
+        <param name="Длина спального места, см">200</param>
+        <param name="Ширина спального места, см">160</param>
+        <param name="Цвет">бирюзовый</param>
+        <count>100</count>
+        
+      </offer>
+      <offer available="true" id="1069914241" group_id="1162310145">
+        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069914241</url>
+        <price>29608.0</price>
+        <oldprice>38976.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425270</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/6585/3486718393/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D1%81%D0%B2%D0%B5%D1%82%D0%BB%D1%8B%D0%B9.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <param name="Матрас в комплекте">Нет</param>
+        <param name="Гарантийный срок">12 месяцев</param>
+        <param name="Высота изголовья, см">100</param>
+        <param name="Материал корпуса">Массив сосны;ДСП</param>
+        <param name="Макс. нагрузка, кг">240</param>
+        <param name="Вид основания">Настил</param>
+        <param name="Подъемный механизм">Нет</param>
+        <param name="Ящики для белья">Нет</param>
+        <param name="Размер спального места, см">160х200</param>
+        <param name="Длина спального места, см">200</param>
+        <param name="Ширина спального места, см">160</param>
+        <param name="Цвет">светло-коричневый</param>
+        <count>100</count>
+        
+      </offer>
+      <offer available="true" id="1069914369" group_id="1162310145">
+        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069914369</url>
+        <price>29608.0</price>
+        <oldprice>38976.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425270</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/6857/3486718665/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D1%81%D0%B5%D1%80%D1%8B%D0%B9.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <param name="Матрас в комплекте">Нет</param>
+        <param name="Гарантийный срок">12 месяцев</param>
+        <param name="Высота изголовья, см">100</param>
+        <param name="Материал корпуса">Массив сосны;ДСП</param>
+        <param name="Макс. нагрузка, кг">240</param>
+        <param name="Вид основания">Настил</param>
+        <param name="Подъемный механизм">Нет</param>
+        <param name="Ящики для белья">Нет</param>
+        <param name="Размер спального места, см">160х200</param>
+        <param name="Длина спального места, см">200</param>
+        <param name="Ширина спального места, см">160</param>
+        <param name="Цвет">темно-серый</param>
+        <count>100</count>
+        
+      </offer>
+      <offer available="true" id="1069914497" group_id="1162310145">
+        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069914497</url>
+        <price>29608.0</price>
+        <oldprice>38976.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425270</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/5201/3486717009/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D0%BC%D0%BE%D0%BB%D0%BE%D1%87%D0%BD%D1%8B%D0%B9.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <param name="Матрас в комплекте">Нет</param>
+        <param name="Гарантийный срок">12 месяцев</param>
+        <param name="Высота изголовья, см">100</param>
+        <param name="Материал корпуса">Массив сосны;ДСП</param>
+        <param name="Макс. нагрузка, кг">240</param>
+        <param name="Вид основания">Настил</param>
+        <param name="Подъемный механизм">Нет</param>
+        <param name="Ящики для белья">Нет</param>
+        <param name="Размер спального места, см">160х200</param>
+        <param name="Длина спального места, см">200</param>
+        <param name="Ширина спального места, см">160</param>
+        <param name="Цвет">молочный</param>
+        <count>100</count>
+        
+      </offer>
+      <offer available="true" id="1069914753" group_id="1162310145">
+        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069914753</url>
+        <price>29608.0</price>
+        <oldprice>38976.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425270</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/7537/3486719345/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D1%82%D0%B5%D1%80%D1%80%D0%B0%D0%BA%D0%BE%D1%82%D0%BE%D0%B2%D1%8B%D0%B9.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <param name="Матрас в комплекте">Нет</param>
+        <param name="Гарантийный срок">12 месяцев</param>
+        <param name="Высота изголовья, см">100</param>
+        <param name="Материал корпуса">Массив сосны;ДСП</param>
+        <param name="Макс. нагрузка, кг">240</param>
+        <param name="Вид основания">Настил</param>
+        <param name="Подъемный механизм">Нет</param>
+        <param name="Ящики для белья">Нет</param>
+        <param name="Размер спального места, см">160х200</param>
+        <param name="Длина спального места, см">200</param>
+        <param name="Ширина спального места, см">160</param>
+        <param name="Цвет">терракотовый</param>
+        <count>100</count>
+        
+      </offer>
+      <offer available="true" id="2417898625" group_id="1162310145">
+        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=2417898625</url>
+        <price>29608.0</price>
+        <oldprice>38976.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425270</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/4729/3486716537/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D0%B2%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <param name="Матрас в комплекте">Нет</param>
+        <param name="Гарантийный срок">12 месяцев</param>
+        <param name="Высота изголовья, см">100</param>
+        <param name="Материал корпуса">Массив сосны;ДСП</param>
+        <param name="Макс. нагрузка, кг">240</param>
+        <param name="Вид основания">Настил</param>
+        <param name="Подъемный механизм">Нет</param>
+        <param name="Ящики для белья">Нет</param>
+        <param name="Размер спального места, см">160х200</param>
+        <param name="Длина спального места, см">200</param>
+        <param name="Ширина спального места, см">160</param>
+        <param name="Цвет">винный</param>
+        <count>100</count>
+        
+      </offer>
+      <offer available="true" id="2417898617" group_id="1162310145">
+        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=2417898617</url>
+        <price>29608.0</price>
+        <oldprice>38976.0</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>31425270</categoryId>
+        <picture>https://cdn.insales-shop.ru/images/products/1/5713/3486717521/%D0%9A%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C_%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0_%D1%81_%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%BC_%D0%BE%D0%BB%D0%B8%D0%B2%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9.png</picture>
+        <store>false</store>
+        <pickup>false</pickup>
+        <delivery>true</delivery>
+        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
+        
+        <vendor>InRoom</vendor>
+        <country_of_origin>Россия</country_of_origin>
+        <disabled>false</disabled>
+        
+        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
+        <param name="Матрас в комплекте">Нет</param>
+        <param name="Гарантийный срок">12 месяцев</param>
+        <param name="Высота изголовья, см">100</param>
+        <param name="Материал корпуса">Массив сосны;ДСП</param>
+        <param name="Макс. нагрузка, кг">240</param>
+        <param name="Вид основания">Настил</param>
+        <param name="Подъемный механизм">Нет</param>
+        <param name="Ящики для белья">Нет</param>
+        <param name="Размер спального места, см">160х200</param>
+        <param name="Длина спального места, см">200</param>
+        <param name="Ширина спального места, см">160</param>
+        <param name="Цвет">оливковый</param>
         <count>100</count>
         
       </offer>
@@ -13232,434 +13713,6 @@
         <param name="Ящики для белья">Нет</param>
         <param name="Размер спального места, см">160х190</param>
         <param name="Длина спального места, см">190</param>
-        <param name="Ширина спального места, см">160</param>
-        <param name="Цвет">терракотовый</param>
-        <count>100</count>
-        
-      </offer>
-
-      <offer available="true" id="1069911937" group_id="1162310145">
-        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069911937</url>
-        <price>29608.0</price>
-        <oldprice>38976.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31425270</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/3969/1479413633/6373586575.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
-        <param name="Матрас в комплекте">Нет</param>
-        <param name="Гарантийный срок">12 месяцев</param>
-        <param name="Высота изголовья, см">100</param>
-        <param name="Материал корпуса">Массив сосны;ДСП</param>
-        <param name="Макс. нагрузка, кг">240</param>
-        <param name="Вид основания">Настил</param>
-        <param name="Подъемный механизм">Нет</param>
-        <param name="Ящики для белья">Нет</param>
-        <param name="Размер спального места, см">160х200</param>
-        <param name="Длина спального места, см">200</param>
-        <param name="Ширина спального места, см">160</param>
-        <param name="Цвет">синий</param>
-        <count>100</count>
-        
-      </offer>
-      <offer available="true" id="1069912321" group_id="1162310145">
-        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069912321</url>
-        <price>29608.0</price>
-        <oldprice>38976.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31425270</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/3073/1479404545/6373586567.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
-        <param name="Матрас в комплекте">Нет</param>
-        <param name="Гарантийный срок">12 месяцев</param>
-        <param name="Высота изголовья, см">100</param>
-        <param name="Материал корпуса">Массив сосны;ДСП</param>
-        <param name="Макс. нагрузка, кг">240</param>
-        <param name="Вид основания">Настил</param>
-        <param name="Подъемный механизм">Нет</param>
-        <param name="Ящики для белья">Нет</param>
-        <param name="Размер спального места, см">160х200</param>
-        <param name="Длина спального места, см">200</param>
-        <param name="Ширина спального места, см">160</param>
-        <param name="Цвет">светло-серый</param>
-        <count>100</count>
-        
-      </offer>
-      <offer available="true" id="1069912577" group_id="1162310145">
-        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069912577</url>
-        <price>29608.0</price>
-        <oldprice>38976.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31425270</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/4225/1479405697/6373586574.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
-        <param name="Матрас в комплекте">Нет</param>
-        <param name="Гарантийный срок">12 месяцев</param>
-        <param name="Высота изголовья, см">100</param>
-        <param name="Материал корпуса">Массив сосны;ДСП</param>
-        <param name="Макс. нагрузка, кг">240</param>
-        <param name="Вид основания">Настил</param>
-        <param name="Подъемный механизм">Нет</param>
-        <param name="Ящики для белья">Нет</param>
-        <param name="Размер спального места, см">160х200</param>
-        <param name="Длина спального места, см">200</param>
-        <param name="Ширина спального места, см">160</param>
-        <param name="Цвет">слоновая кость</param>
-        <count>100</count>
-        
-      </offer>
-      <offer available="true" id="1069912833" group_id="1162310145">
-        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069912833</url>
-        <price>29608.0</price>
-        <oldprice>38976.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31425270</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/1281/1479410945/6373586554.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
-        <param name="Матрас в комплекте">Нет</param>
-        <param name="Гарантийный срок">12 месяцев</param>
-        <param name="Высота изголовья, см">100</param>
-        <param name="Материал корпуса">Массив сосны;ДСП</param>
-        <param name="Макс. нагрузка, кг">240</param>
-        <param name="Вид основания">Настил</param>
-        <param name="Подъемный механизм">Нет</param>
-        <param name="Ящики для белья">Нет</param>
-        <param name="Размер спального места, см">160х200</param>
-        <param name="Длина спального места, см">200</param>
-        <param name="Ширина спального места, см">160</param>
-        <param name="Цвет">пыльная роза</param>
-        <count>100</count>
-        
-      </offer>
-      <offer available="true" id="1069913089" group_id="1162310145">
-        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069913089</url>
-        <price>29608.0</price>
-        <oldprice>38976.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31425270</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/2561/1479412225/6373586555.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
-        <param name="Матрас в комплекте">Нет</param>
-        <param name="Гарантийный срок">12 месяцев</param>
-        <param name="Высота изголовья, см">100</param>
-        <param name="Материал корпуса">Массив сосны;ДСП</param>
-        <param name="Макс. нагрузка, кг">240</param>
-        <param name="Вид основания">Настил</param>
-        <param name="Подъемный механизм">Нет</param>
-        <param name="Ящики для белья">Нет</param>
-        <param name="Размер спального места, см">160х200</param>
-        <param name="Длина спального места, см">200</param>
-        <param name="Ширина спального места, см">160</param>
-        <param name="Цвет">мятный</param>
-        <count>100</count>
-        
-      </offer>
-      <offer available="true" id="1069913345" group_id="1162310145">
-        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069913345</url>
-        <price>29608.0</price>
-        <oldprice>38976.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31425270</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/513/1479418369/Coffee.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
-        <param name="Матрас в комплекте">Нет</param>
-        <param name="Гарантийный срок">12 месяцев</param>
-        <param name="Высота изголовья, см">100</param>
-        <param name="Материал корпуса">Массив сосны;ДСП</param>
-        <param name="Макс. нагрузка, кг">240</param>
-        <param name="Вид основания">Настил</param>
-        <param name="Подъемный механизм">Нет</param>
-        <param name="Ящики для белья">Нет</param>
-        <param name="Размер спального места, см">160х200</param>
-        <param name="Длина спального места, см">200</param>
-        <param name="Ширина спального места, см">160</param>
-        <param name="Цвет">темно-коричневый</param>
-        <count>100</count>
-        
-      </offer>
-      <offer available="true" id="1069913729" group_id="1162310145">
-        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069913729</url>
-        <price>29608.0</price>
-        <oldprice>38976.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31425270</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/5761/1479415425/6373586562.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
-        <param name="Матрас в комплекте">Нет</param>
-        <param name="Гарантийный срок">12 месяцев</param>
-        <param name="Высота изголовья, см">100</param>
-        <param name="Материал корпуса">Массив сосны;ДСП</param>
-        <param name="Макс. нагрузка, кг">240</param>
-        <param name="Вид основания">Настил</param>
-        <param name="Подъемный механизм">Нет</param>
-        <param name="Ящики для белья">Нет</param>
-        <param name="Размер спального места, см">160х200</param>
-        <param name="Длина спального места, см">200</param>
-        <param name="Ширина спального места, см">160</param>
-        <param name="Цвет">бежевый</param>
-        <count>100</count>
-        
-      </offer>
-      <offer available="true" id="1069913985" group_id="1162310145">
-        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069913985</url>
-        <price>29608.0</price>
-        <oldprice>38976.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31425270</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/5377/1479406849/6373586576.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
-        <param name="Матрас в комплекте">Нет</param>
-        <param name="Гарантийный срок">12 месяцев</param>
-        <param name="Высота изголовья, см">100</param>
-        <param name="Материал корпуса">Массив сосны;ДСП</param>
-        <param name="Макс. нагрузка, кг">240</param>
-        <param name="Вид основания">Настил</param>
-        <param name="Подъемный механизм">Нет</param>
-        <param name="Ящики для белья">Нет</param>
-        <param name="Размер спального места, см">160х200</param>
-        <param name="Длина спального места, см">200</param>
-        <param name="Ширина спального места, см">160</param>
-        <param name="Цвет">черный</param>
-        <count>100</count>
-        
-      </offer>
-      <offer available="true" id="1069914113" group_id="1162310145">
-        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069914113</url>
-        <price>29608.0</price>
-        <oldprice>38976.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31425270</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/7425/1479408897/6373586561.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
-        <param name="Матрас в комплекте">Нет</param>
-        <param name="Гарантийный срок">12 месяцев</param>
-        <param name="Высота изголовья, см">100</param>
-        <param name="Материал корпуса">Массив сосны;ДСП</param>
-        <param name="Макс. нагрузка, кг">240</param>
-        <param name="Вид основания">Настил</param>
-        <param name="Подъемный механизм">Нет</param>
-        <param name="Ящики для белья">Нет</param>
-        <param name="Размер спального места, см">160х200</param>
-        <param name="Длина спального места, см">200</param>
-        <param name="Ширина спального места, см">160</param>
-        <param name="Цвет">бирюзовый</param>
-        <count>100</count>
-        
-      </offer>
-      <offer available="true" id="1069914241" group_id="1162310145">
-        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069914241</url>
-        <price>29608.0</price>
-        <oldprice>38976.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31425270</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/6273/1479407745/6373586570.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
-        <param name="Матрас в комплекте">Нет</param>
-        <param name="Гарантийный срок">12 месяцев</param>
-        <param name="Высота изголовья, см">100</param>
-        <param name="Материал корпуса">Массив сосны;ДСП</param>
-        <param name="Макс. нагрузка, кг">240</param>
-        <param name="Вид основания">Настил</param>
-        <param name="Подъемный механизм">Нет</param>
-        <param name="Ящики для белья">Нет</param>
-        <param name="Размер спального места, см">160х200</param>
-        <param name="Длина спального места, см">200</param>
-        <param name="Ширина спального места, см">160</param>
-        <param name="Цвет">светло-коричневый</param>
-        <count>100</count>
-        
-      </offer>
-      <offer available="true" id="1069914369" group_id="1162310145">
-        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069914369</url>
-        <price>29608.0</price>
-        <oldprice>38976.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31425270</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/1/1479409665/6373586564.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
-        <param name="Матрас в комплекте">Нет</param>
-        <param name="Гарантийный срок">12 месяцев</param>
-        <param name="Высота изголовья, см">100</param>
-        <param name="Материал корпуса">Массив сосны;ДСП</param>
-        <param name="Макс. нагрузка, кг">240</param>
-        <param name="Вид основания">Настил</param>
-        <param name="Подъемный механизм">Нет</param>
-        <param name="Ящики для белья">Нет</param>
-        <param name="Размер спального места, см">160х200</param>
-        <param name="Длина спального места, см">200</param>
-        <param name="Ширина спального места, см">160</param>
-        <param name="Цвет">темно-серый</param>
-        <count>100</count>
-        
-      </offer>
-      <offer available="true" id="1069914497" group_id="1162310145">
-        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069914497</url>
-        <price>29608.0</price>
-        <oldprice>38976.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31425270</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/2945/1479420801/Milk.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
-        <param name="Матрас в комплекте">Нет</param>
-        <param name="Гарантийный срок">12 месяцев</param>
-        <param name="Высота изголовья, см">100</param>
-        <param name="Материал корпуса">Массив сосны;ДСП</param>
-        <param name="Макс. нагрузка, кг">240</param>
-        <param name="Вид основания">Настил</param>
-        <param name="Подъемный механизм">Нет</param>
-        <param name="Ящики для белья">Нет</param>
-        <param name="Размер спального места, см">160х200</param>
-        <param name="Длина спального места, см">200</param>
-        <param name="Ширина спального места, см">160</param>
-        <param name="Цвет">молочный</param>
-        <count>100</count>
-        
-      </offer>
-      <offer available="true" id="1069914753" group_id="1162310145">
-        <url>https://in-room.ru/product/dvuspalnaya-krovat-s-nastilom-optima-160h200?variant_id=1069914753</url>
-        <price>29608.0</price>
-        <oldprice>38976.0</oldprice>
-        <currencyId>RUB</currencyId>
-        <categoryId>31425270</categoryId>
-        <picture>https://cdn.insales-shop.ru/images/products/1/3073/1479404545/6373586567.jpg</picture>
-        <picture>https://cdn.insales-shop.ru/images/products/1/4225/1479405697/6373586574.jpg</picture>
-        <picture>https://cdn.insales-shop.ru/images/products/1/5377/1479406849/6373586576.jpg</picture>
-        <picture>https://cdn.insales-shop.ru/images/products/1/6273/1479407745/6373586570.jpg</picture>
-        <picture>https://cdn.insales-shop.ru/images/products/1/7425/1479408897/6373586561.jpg</picture>
-        <picture>https://cdn.insales-shop.ru/images/products/1/1/1479409665/6373586564.jpg</picture>
-        <picture>https://cdn.insales-shop.ru/images/products/1/1281/1479410945/6373586554.jpg</picture>
-        <picture>https://cdn.insales-shop.ru/images/products/1/2561/1479412225/6373586555.jpg</picture>
-        <picture>https://cdn.insales-shop.ru/images/products/1/3969/1479413633/6373586575.jpg</picture>
-        <picture>https://cdn.insales-shop.ru/images/products/1/5761/1479415425/6373586562.jpg</picture>
-        <picture>https://cdn.insales-shop.ru/images/products/1/513/1479418369/Coffee.jpg</picture>
-        <picture>https://cdn.insales-shop.ru/images/products/1/2945/1479420801/Milk.jpg</picture>
-        <store>false</store>
-        <pickup>false</pickup>
-        <delivery>true</delivery>
-        <name>Двуспальная кровать с настилом Оптима, 160х200</name>
-        
-        <vendor>InRoom</vendor>
-        <country_of_origin>Россия</country_of_origin>
-        <disabled>false</disabled>
-        
-        <description>Кровать «Оптима» 160×200 с ровным настилом из ДСП. Велюровая обивка, массив сосны, без подъемного механизма и ящика. Выбор цвета. Доставка по России.</description>
-        <param name="Матрас в комплекте">Нет</param>
-        <param name="Гарантийный срок">12 месяцев</param>
-        <param name="Высота изголовья, см">100</param>
-        <param name="Материал корпуса">Массив сосны;ДСП</param>
-        <param name="Макс. нагрузка, кг">240</param>
-        <param name="Вид основания">Настил</param>
-        <param name="Подъемный механизм">Нет</param>
-        <param name="Ящики для белья">Нет</param>
-        <param name="Размер спального места, см">160х200</param>
-        <param name="Длина спального места, см">200</param>
         <param name="Ширина спального места, см">160</param>
         <param name="Цвет">терракотовый</param>
         <count>100</count>
